@@ -29,3 +29,4 @@ I enjoy building real-world AI systems that can help people in education, health
 
 I'm still learning and improving every day.  
 My goal is to build useful AI projects, contribute to open source, and create technology that helps people.
+💙 If you enjoy my work and want to support me, you can donate here: **0411000741121 (Vietcombank - VCB - Dang Huu Khiem)**
