@@ -24,6 +24,8 @@ I enjoy building real-world AI systems that can help people in education, health
 
 - IC3 Digital Literacy Certification
 - IELTS 7.5
+- 2nd prize in a provincial Youth Informatics Competition
+- Consolation prize in the Southern Region Youth Informatics Competition
 - 2nd prize in a provincial MC competition
 - 3rd prize in a city-level English public speaking competition
 
